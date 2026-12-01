@@ -1,0 +1,48 @@
+# Build output
+*.iml
+.gradle/
+.kotlin/
+build/
+/captures
+.externalNativeBuild
+.cxx
+*.apk
+*.aab
+*.ap_
+*.dex
+output-metadata.json
+
+# IDE / OS
+/.idea/
+.DS_Store
+Thumbs.db
+
+# Local machine config (contains your SDK path)
+local.properties
+
+# ---- SECRETS: never commit any of these ----
+keystore.properties
+signing.properties
+secrets.properties
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+*.key
+*.b64
+.env
+.env.*
+google-services.json
+play-service-account*.json
+service-account*.json
+
+# Offline AI model files (hundreds of MB, licensed separately: never commit)
+models/
+*.task
+*.litertlm
+*.tflite
+*.bin
+
+# Local working notes
+handover*.md

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Android < 12. The encrypted API-key store is never backed up (its Keystore key can't leave the device anyway). -->
+<!-- Only the database and preferences are included, so files/models/ (the offline AI model) is never backed up. -->
+<full-backup-content>
+    <include domain="database" path="." />
+    <include domain="sharedpref" path="." />
+    <exclude domain="sharedpref" path="secure_store.xml" />
+</full-backup-content>

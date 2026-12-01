@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wallet: Privacy policy</title>
+<style>
+  body { font: 16px/1.6 system-ui, -apple-system, Segoe UI, Roboto, sans-serif; max-width: 720px; margin: 40px auto; padding: 0 20px; color: #111; }
+  h1 { font-size: 32px; letter-spacing: -0.5px; } h2 { margin-top: 32px; }
+  img { width: 64px; border-radius: 14px; } a { color: #276EF1; }
+  @media (prefers-color-scheme: dark) { body { background: #000; color: #eee; } }
+</style>
+</head>
+<body>
+<img src="assets/logo.svg" alt="Wallet logo">
+<h1>Wallet privacy policy</h1>
+<p><em>Last updated: 1 December 2026</em></p>
+<p>Wallet is a personal finance tracker built so that <strong>your data stays on your phone</strong>.</p>
+<h2>What we collect</h2>
+<p>Nothing. No account system, no servers of our own, no analytics, no advertising, no crash reporting.</p>
+<h2>Where your data is stored</h2>
+<p>Accounts, transactions, budgets, recurring items, settings and notes are stored in the app's private storage on your device. If Android backup is on, Android may include the app's database in your own Google device backup (you can turn this off in Android settings). API keys are never backed up.</p>
+<h2>Exports</h2>
+<p>Backups (JSON) and CSV exports are written only to a location you choose. They contain your financial data, so keep them private.</p>
+<h2>Optional AI</h2>
+<p><strong>On-device (default):</strong> questions are answered on your phone. Nothing is sent anywhere.</p>
+<p><strong>Offline AI model (opt-in):</strong> if you tap <em>Enable AI and download</em>, Wallet downloads Google's Gemma 3 1B model file (about 550 MB) once from this project's GitHub release page over HTTPS. The request contains nothing about you or your data (GitHub sees your IP address, as any web server does). The file is verified against a fixed SHA-256 fingerprint, stored only in the app's private storage, excluded from backups, and runs fully offline: your questions and data never leave the phone. You can delete it in Settings &rarr; AI assistant. The model is provided under the <a href="https://ai.google.dev/gemma/terms">Gemma Terms of Use</a>.</p>
+<p><strong>Cloud AI (opt-in):</strong> if you pick Google Gemini or Groq in Settings &rarr; AI assistant and enter your own API key, each question is sent to that provider together with a short summary computed on your phone (totals, balances, budgets, recurring items, category and account names). Transaction notes and your Notes are never sent. The provider processes this under its own terms: <a href="https://ai.google.dev/gemini-api/terms">Google Gemini API terms</a>, <a href="https://groq.com/privacy-policy/">Groq privacy policy</a>. On free tiers providers may use submitted content to improve their services. You can switch back to on-device or delete your key at any time.</p>
+<h2>Permissions</h2>
+<p>Notifications (recurring reminders), biometrics (optional app lock), internet (only to download the optional offline AI model and for the optional cloud AI).</p>
+<h2>Children</h2>
+<p>Wallet is not directed at children under 13.</p>
+<h2>Contact</h2>
+<p>Open an issue on the project's GitHub page.</p>
+</body>
+</html>
