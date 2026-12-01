@@ -1,7 +1,7 @@
 # Single place to bump versions. If sync complains, let Android Studio's
 # "Upgrade Assistant" / quick-fix suggest the nearest valid one.
 [versions]
-agp = "8.11.1"
+agp = "9.5.3"
 kotlin = "2.2.0"
 ksp = "2.2.0-2.0.2"
 hilt = "2.57"
