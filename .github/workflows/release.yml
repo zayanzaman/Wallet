@@ -18,7 +18,7 @@ jobs:
         with:
           distribution: temurin
           java-version: 21
-      - uses: gradle/actions/setup-gradle@v4
+      - uses: gradle/actions/setup-gradle@v6
 
       # The upload keystore is stored as an encrypted repository secret (base64), written to the runner's temp dir
       # only for this job, and never printed. GitHub masks secret values in logs.
