@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wallet: Privacy policy</title>
+<style>
+  body { font: 16px/1.6 system-ui, -apple-system, Segoe UI, Roboto, sans-serif; max-width: 720px; margin: 40px auto; padding: 0 20px; color: #111; }
+  h1 { font-size: 32px; letter-spacing: -0.5px; } h2 { margin-top: 32px; }
+  img { width: 64px; border-radius: 14px; } a { color: #276EF1; }
+  @media (prefers-color-scheme: dark) { body { background: #000; color: #eee; } }
+</style>
+</head>
+<body>
+<img src="assets/logo.svg" alt="Wallet logo">
+<h1>Privacy Policy</h1>
+<p><strong>Wallet</strong>, effective 1 December 2026</p>
+<p>Wallet keeps your financial data on your phone. This policy explains what the app stores and the optional features that use the internet.</p>
+
+<h2>Summary</h2>
+<ul>
+  <li>No account, no sign-in.</li>
+  <li>No ads, no analytics, no crash reporting, no tracking.</li>
+  <li>No data is sent to the developer or to any server operated by the developer.</li>
+  <li>Your transactions and notes never leave your device unless you export them yourself.</li>
+</ul>
+
+<h2>What is stored on your device</h2>
+<p>Accounts, transactions, budgets, recurring items, notes and settings are stored in the app's private storage. If Android backup is turned on, Android may include the app's database in your own Google device backup; you can turn this off in Android settings. API keys are never included in backups.</p>
+<p>Backups (JSON) and CSV exports are only written to a location you choose. They contain your financial data, so keep them private.</p>
+
+<h2>Optional AI features</h2>
+<p><strong>On-device:</strong> questions are answered on your phone, using Gemini Nano on supported phones or the built-in rules. Nothing is sent anywhere.</p>
+<p><strong>Offline AI model:</strong> if you tap <em>Enable AI and download</em>, Wallet downloads the Qwen 2.5 0.5B Instruct model (about 550 MB) once from this project's GitHub releases over HTTPS. The request contains nothing about you or your data, although GitHub sees your IP address like any website. After that the model runs offline and your questions stay on the phone. You can delete it in Settings &rarr; AI assistant. The model is released under the <a href="https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct/blob/main/LICENSE">Apache 2.0 licence</a>.</p>
+<p><strong>Cloud AI:</strong> if you choose Google Gemini or Groq and enter your own API key, each question is sent to that provider together with a short summary made on your phone (totals, balances, budgets, recurring items and category and account names). Transaction notes and your Notes are never sent. The provider handles this data under its own terms (<a href="https://ai.google.dev/gemini-api/terms">Gemini API terms</a>, <a href="https://groq.com/privacy-policy/">Groq privacy policy</a>). Free tiers may use what you send to improve their services. You can switch back to on-device or remove your key at any time.</p>
+
+<h2>Permissions</h2>
+<p>Notifications (reminders for recurring items), biometrics (optional app lock) and internet (only for the optional offline model download and cloud AI).</p>
+
+<h2>Children</h2>
+<p>Wallet is not directed at children under 13.</p>
+
+<h2>Changes to this policy</h2>
+<p>Changes will be posted here with a new effective date.</p>
+
+<h2>Contact</h2>
+<p>Open an issue on the project's <a href="https://github.com/zayanzaman/Wallet">GitHub page</a>.</p>
+</body>
+</html>
