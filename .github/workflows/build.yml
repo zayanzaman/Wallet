@@ -16,7 +16,7 @@ jobs:
         with:
           fetch-depth: 0
       # Fails the build if an API key, keystore password or similar secret ever lands in the repo history.
-      - uses: gitleaks/gitleaks-action@v2
+      - uses: gitleaks/gitleaks-action@v3
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
