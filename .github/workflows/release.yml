@@ -50,7 +50,7 @@ jobs:
         run: rm -f "$RUNNER_TEMP/upload.jks"
 
       - name: Publish GitHub Release
-        uses: softprops/action-gh-release@v2
+        uses: softprops/action-gh-release@v3
         with:
           # The AAB is kept as a workflow artifact for Google Play.
           files: |
